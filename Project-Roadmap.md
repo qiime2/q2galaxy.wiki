@@ -1,8 +1,4 @@
-This document is intended to be an informal record of decisions and ideas for integrating QIIME 2 and Galaxy.
-
-Expect tpyos and, poor grammer. Neither should what is documented here be considered prescriptive.
-
-## Project Plan:
+# Project Plan:
 
  1. Build a testing plugin inside of q2galaxy
     1. Improve [SDK-controlled plugin registration](https://github.com/qiime2/qiime2/pull/431)
