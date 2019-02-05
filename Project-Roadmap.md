@@ -8,7 +8,7 @@ Expect tpyos and, poor grammer. Neither should what is documented here be consid
     1. Improve [SDK-controlled plugin registration](https://github.com/qiime2/qiime2/pull/431)
  1. Register examples which can be tested via Galaxy
     1. Make .qz[av] files testable in Galaxy
-    1. Extend plugin API to admit usage examples
+    1. [Extend plugin API to admit usage examples](https://github.com/qiime2/q2galaxy/wiki/Plugin-API-for-Usage)
  1. Handle tabular data <-> qiime2.Metadata conversion
  1. Write actions which use various combinations of plugin-registrable input
     1. Pay particular attention to odd combinations such as optional booleans, etc
