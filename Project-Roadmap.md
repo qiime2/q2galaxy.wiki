@@ -3,7 +3,7 @@
  1. Build a testing plugin inside of q2galaxy
     1. Improve [SDK-controlled plugin registration](https://github.com/qiime2/qiime2/pull/431)
  1. Register examples which can be tested via Galaxy
-    1. Make .qz[av] files testable in Galaxy
+    1. Make [.qz[av] files testable in Galaxy](https://github.com/galaxyproject/galaxy/pull/7297#issuecomment-459973607)
     1. [Extend plugin API to admit usage examples](https://github.com/qiime2/q2galaxy/wiki/Plugin-API-for-Usage)
  1. Handle tabular data <-> qiime2.Metadata conversion
  1. Write actions which use various combinations of plugin-registrable input
